@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">Phone</string>
+
+    <!-- Dock & Tabs -->
+    <string name="tab_recents">Recents</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tab_keypad">Keypad</string>
+    <string name="tab_messages">Messages</string>
+
+    <!-- Common Actions -->
+    <string name="action_search">Search</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_done">Done</string>
+    <string name="action_back">Back</string>
+    <string name="action_call">Call</string>
+    <string name="action_message">Message</string>
+    <string name="action_video">Video</string>
+    <string name="action_mail">Mail</string>
+    <string name="action_theme_studio">Themes</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Recents -->
+    <string name="recents_title">Recents</string>
+    <string name="recents_filter_all">All</string>
+    <string name="recents_filter_missed">Missed</string>
+    <string name="recents_search_placeholder">Search calls or numbers</string>
+    <string name="recents_empty_title">No Recent Calls</string>
+    <string name="recents_empty_subtitle">Your recent incoming, outgoing, and missed calls will flow in here.</string>
+    <string name="recents_clear_all">Clear All</string>
+    <string name="recents_action_copy_number">Copy Number</string>
+    <string name="recents_action_add_contact">Add Contact</string>
+    <string name="recents_action_edit_contact">Edit Contact</string>
+    <string name="recents_action_block_number">Block Number</string>
+    <string name="recents_action_unblock_number">Unblock Number</string>
+
+    <!-- Contacts -->
+    <string name="contacts_title">Contacts</string>
+    <string name="contacts_search_placeholder">Search name, phone, company</string>
+    <string name="contacts_favorites">Favorites</string>
+    <string name="contacts_add">New Contact</string>
+    <string name="contacts_edit">Edit Contact</string>
+    <string name="contacts_empty_title">No Contacts Found</string>
+    <string name="contacts_empty_subtitle">Tap + to add someone to your liquid glass address book.</string>
+    <string name="contact_first_name">First Name</string>
+    <string name="contact_last_name">Last Name</string>
+    <string name="contact_phone">Phone Number</string>
+    <string name="contact_email">Email Address</string>
+    <string name="contact_company">Company or Role</string>
+    <string name="contact_label">Phone Label</string>
+    <string name="contact_notes">Notes</string>
+    <string name="contact_add_photo">Choose Photo</string>
+    <string name="contact_favorite_toggle">Add to Favorites</string>
+    <string name="contact_carrier_dial">Carrier Dialer</string>
+
+    <!-- Keypad -->
+    <string name="keypad_add_number">Add Number</string>
+    <string name="keypad_call_button">Place Call</string>
+    <string name="keypad_backspace">Delete Digit</string>
+
+    <!-- Messages -->
+    <string name="messages_title">Messages</string>
+    <string name="messages_search_placeholder">Search conversations</string>
+    <string name="messages_new_chat">New Message</string>
+    <string name="messages_input_placeholder">Liquid Message</string>
+    <string name="messages_empty_title">No Messages Yet</string>
+    <string name="messages_empty_subtitle">Start a crystal-clear conversation with any contact.</string>
+    <string name="messages_send_sms">Open SMS</string>
+    <string name="messages_delivered">Delivered</string>
+    <string name="messages_read">Read</string>
+
+    <!-- Active Call -->
+    <string name="call_status_dialing">Calling…</string>
+    <string name="call_status_ringing">Ringing…</string>
+    <string name="call_status_on_hold">On Hold</string>
+    <string name="call_status_facetime">FaceTime Video • HD</string>
+    <string name="call_action_mute">Mute</string>
+    <string name="call_action_keypad">Keypad</string>
+    <string name="call_action_speaker">Speaker</string>
+    <string name="call_action_hold">Hold</string>
+    <string name="call_action_resume">Resume</string>
+    <string name="call_action_facetime">FaceTime</string>
+    <string name="call_action_record">Record</string>
+    <string name="call_action_stop_record">Stop Rec</string>
+    <string name="call_action_add">Add Call</string>
+    <string name="call_action_video">Video</string>
+    <string name="call_action_contacts">Contacts</string>
+    <string name="call_action_end">End Call</string>
+    <string name="call_recording_saved">Call recording saved</string>
+    <string name="call_recording_permission_needed">Microphone permission is needed to record calls</string>
+    <string name="call_keypad_hide">Hide</string>
+    <string name="call_wallpaper_button">Wallpaper</string>
+    <string name="incoming_reply_title">Reply &amp; Decline</string>
+    <string name="incoming_reply_call_later">I\'ll call you later.</string>
+    <string name="incoming_reply_cant_talk">Can\'t talk right now.</string>
+    <string name="incoming_reply_on_my_way">On my way!</string>
+    <string name="incoming_reply_in_meeting">In a meeting, call you back soon.</string>
+    <string name="incoming_reply_custom_placeholder">Type a custom reply…</string>
+    <string name="incoming_reply_send">Send</string>
+    <string name="incoming_message_hold_hint">Hold: Reply</string>
+
+    <!-- Theme Studio -->
+    <string name="theme_studio_title">Liquid Glass Studio</string>
+    <string name="theme_studio_appearance">Appearance</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_studio_palette">Glass Palette</string>
+    <string name="theme_studio_call_wallpaper">Calling Wallpaper</string>
+    <string name="theme_studio_frosted_depth">Glass Frost Depth</string>
+    <string name="theme_studio_dtmf_tones">Keypad Tones</string>
+
+    <!-- Default Phone App -->
+    <string name="default_phone_title">Default Phone App</string>
+    <string name="default_phone_active_subtitle">Active — handling all incoming &amp; outgoing calls</string>
+    <string name="default_phone_inactive_subtitle">Apply as your phone\'s default dialer on this device</string>
+    <string name="default_phone_apply_button">Apply</string>
+    <string name="default_phone_active_badge">Active</string>
+    <string name="default_phone_applied_notice">Phone is now your Default Phone App</string>
+</resources>

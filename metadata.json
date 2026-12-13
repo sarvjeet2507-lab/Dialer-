@@ -1,0 +1,6 @@
+{
+  "name": "Phone",
+  "description": "Sleek dialer and messaging app with water liquid glass UI, custom themes, contact management, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
